@@ -8,6 +8,7 @@ Follow [the lesson prompt](LESSON_PROMPT.md). Check this index and all previous 
 
 | Taiwan date | Lesson | Target words | Phrases (business / everyday) |
 | --- | --- | --- | --- |
+| 2026-11-29 | [Community resources and living conditions](lessons/2026-11-29.md) | affluent; prosperous; deprived; scarce; ample | pool our resources (business); make ends meet (everyday) |
 | 2026-11-28 | [Describing spaces and atmosphere](lessons/2026-11-28.md) | serene; secluded; vibrant; exquisite; renowned | set the tone (business); a change of scenery (everyday) |
 | 2026-11-24 | [From research to publication](lessons/2026-11-24.md) | neoliberalism; culminate; monograph; sanctions; forensic | Sunset a project; See something through |
 | 2026-11-23 | [Materials, objects, and access](lessons/2026-11-23.md) | paraphernalia; substrate; esoteric; retrieval; preservation | Archival digitization; Behind the scenes |
