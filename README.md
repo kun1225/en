@@ -4,6 +4,13 @@ Daily lessons at 9:00 a.m. Asia/Taipei. Dates below are Taiwan dates.
 
 Follow [the lesson prompt](LESSON_PROMPT.md). Check this index and all previous lessons before choosing new target words or phrases.
 
+## Cheat sheets
+
+Standalone reference tables for review and memorization; separate from the daily lessons.
+
+- [100 useful words and linking expressions](cheat-sheets/100-useful-words-and-linking-expressions.md)
+- [100 useful phrases, idioms, and slang](cheat-sheets/100-useful-phrases-idioms-and-slang.md)
+
 ## Lesson index
 
 | Taiwan date | Lesson | Target words | Phrases (business / everyday) |
