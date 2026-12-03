@@ -1,8 +1,8 @@
-# 100 Useful English Words and Linking Expressions
+# 100 Useful English Adverbs and Linking Expressions
 
-副詞、形容詞與連接用語速查表。每項附詞性、繁體中文意思與自然例句，方便日常查閱和背誦。這是獨立 cheat sheet，不是每日課程；可複習已學過的字，不以全部未學過為目標，也不限定 CEFR 等級。
+副詞與連接用語速查表。每項附詞性、繁體中文意思與自然例句，方便日常查閱和背誦。這是獨立 cheat sheet，不是每日課程；可複習已學過的字，不以全部未學過為目標，也不限定 CEFR 等級。
 
-**編排：** 1–40 副詞；41–70 形容詞；71–100 連接、介系詞與轉承用語。Instead of、in spite of 等是多字用語，不是單一連接詞。
+**編排：** 1–55 副詞；56–100 連接、介系詞與轉承用語。Instead of、in spite of 等是多字用語，不是單一連接詞。
 
 | 編號 | 單字或用語 | 詞性或類型 | 繁體中文意思 | 自然例句 |
 | --- | --- | --- | --- | --- |
@@ -46,66 +46,66 @@
 | 38 | merely | 副詞 | 僅僅（較正式） | I was merely asking. |
 | 39 | roughly | 副詞 | 大約；粗略地 | It costs roughly fifty dollars. |
 | 40 | ultimately | 副詞 | 最終；歸根究柢 | Ultimately, the choice is yours. |
-| 41 | practical | 形容詞 | 實用的；切實可行的 | That's practical advice. |
-| 42 | pragmatic | 形容詞 | 務實、重視實效的 | We took a pragmatic approach. |
-| 43 | feasible | 形容詞 | 可實行的 | Is a Friday launch feasible? |
-| 44 | viable | 形容詞 | 有成功機會的；可持續經營的 | We need a viable business model. |
-| 45 | reliable | 形容詞 | 可靠的 | We need reliable information. |
-| 46 | consistent | 形容詞 | 一致的；穩定的 | Her results are consistent from week to week. |
-| 47 | persistent | 形容詞 | 堅持不懈的；持續的 | He was persistent in seeking an answer. |
-| 48 | flexible | 形容詞 | 有彈性的 | My working hours are flexible. |
-| 49 | adaptable | 形容詞 | 能適應變化的 | She's adaptable in unfamiliar situations. |
-| 50 | efficient | 形容詞 | 有效率、少浪費的 | This is a more efficient process. |
-| 51 | effective | 形容詞 | 能達成效果的 | The treatment was effective. |
-| 52 | appropriate | 形容詞 | 適當的 | Is this appropriate for a client meeting? |
-| 53 | relevant | 形容詞 | 相關的 | Please include only relevant details. |
-| 54 | specific | 形容詞 | 具體的；特定的 | Can you give a specific example? |
-| 55 | explicit | 形容詞 | 明確說明的 | We need explicit permission. |
-| 56 | subtle | 形容詞 | 細微的；含蓄的 | There's a subtle difference. |
-| 57 | distinctive | 形容詞 | 有辨識度的 | She has a distinctive voice. |
-| 58 | authentic | 形容詞 | 真實的；非偽造的 | Is this document authentic? |
-| 59 | compelling | 形容詞 | 很有說服力的；引人入勝的 | That's a compelling argument. |
-| 60 | plausible | 形容詞 | 看似合理可信的 | Her explanation sounds plausible. |
-| 61 | reluctant | 形容詞 | 不情願的 | I'm reluctant to promise a date. |
-| 62 | skeptical | 形容詞 | 懷疑的（英式亦作 sceptical） | I'm skeptical about that claim. |
-| 63 | constructive | 形容詞 | 有建設性的 | Thanks for the constructive feedback. |
-| 64 | tactful | 形容詞 | 得體、顧及感受的 | She gave a tactful reply. |
-| 65 | receptive | 形容詞 | 願意聆聽並考慮的 | He's receptive to new ideas. |
-| 66 | overwhelming | 形容詞 | 令人難以承受的；壓倒性的 | The workload felt overwhelming. |
-| 67 | tedious | 形容詞 | 冗長乏味的 | Copying the records was tedious. |
-| 68 | scarce | 形容詞 | 稀缺、難以取得的 | Affordable housing is scarce. |
-| 69 | ample | 形容詞 | 充裕、綽綽有餘的 | We have ample time. |
-| 70 | understated | 形容詞 | 低調、不張揚的 | I like its understated design. |
-| 71 | although | 連接詞 | 雖然（接子句） | Although it rained, we went out. |
-| 72 | even though | 連接詞組 | 即使事實如此；雖然（語氣較強） | Even though I was tired, I stayed. |
-| 73 | though | 連接詞 | 雖然 | Though it's small, it's comfortable. |
-| 74 | whereas | 連接詞 | 然而；相較之下 | I prefer tea, whereas he likes coffee. |
-| 75 | while | 連接詞 | 當……時；相較之下 | I cooked while she set the table. |
-| 76 | unless | 連接詞 | 除非；若不 | We'll go unless it rains. |
-| 77 | provided that | 連接詞組 | 只要；以……為條件 | You can join provided that you register. |
-| 78 | as long as | 連接詞組 | 只要 | You can stay as long as you're quiet. |
-| 79 | even if | 連接詞組 | 即使（假設情況） | I'll go even if it rains. |
-| 80 | whether | 連接詞 | 是否；不論是否 | I don't know whether she's coming. |
-| 81 | in case | 連接詞組 | 以防；免得 | Take a coat in case it gets cold. |
-| 82 | once | 連接詞 | 一旦；……之後 | Call me once you arrive. |
-| 83 | until | 連接詞 | 直到……為止 | Wait until the light turns green. |
-| 84 | before | 連接詞 | 在……之前 | Check the address before you leave. |
-| 85 | after | 連接詞 | 在……之後 | We'll eat after they arrive. |
-| 86 | since | 連接詞 | 自從；既然 | Since you're here, let's begin. |
-| 87 | because | 連接詞 | 因為 | We stayed home because it rained. |
-| 88 | so that | 連接詞組 | 以便；為了讓 | Speak slowly so that everyone can follow. |
-| 89 | in order to | 不定詞目的用語 | 為了（接原形動詞） | I left early in order to catch the train. |
-| 90 | instead of | 介系詞組 | 而不是；取代（接名詞或 -ing） | Let's walk instead of driving. |
-| 91 | rather than | 比較／選擇連接用語 | 而非；寧可……不…… | I chose to wait rather than complain. |
-| 92 | despite | 介系詞 | 儘管（接名詞或 -ing） | We went out despite the rain. |
-| 93 | in spite of | 介系詞組 | 儘管（接名詞或 -ing） | She smiled in spite of the pain. |
-| 94 | because of | 介系詞組 | 因為（接名詞） | The game stopped because of the rain. |
-| 95 | due to | 介系詞組 | 由於（接名詞） | The delay was due to traffic. |
-| 96 | in addition to | 介系詞組 | 除了……之外還有 | In addition to teaching, she writes. |
-| 97 | as well as | 補充連接用語 | 除了……也；以及 | He designs as well as writes. |
-| 98 | in contrast | 銜接用語 | 相較之下 | The first room is dark. In contrast, this one is bright. |
-| 99 | for instance | 舉例用語 | 例如 | Try a new hobby, for instance, painting. |
-| 100 | in other words | 改述用語 | 換句話說 | It's optional; in other words, you can choose. |
+| 41 | accordingly | 副詞 | 因此；相應地（較正式） | The deadline changed, so we adjusted our plans accordingly. |
+| 42 | conversely | 副詞 | 反過來說；相反地（較正式） | Higher prices may reduce demand; conversely, lower prices may increase it. |
+| 43 | subsequently | 副詞 | 隨後；之後（較正式） | She joined in May and subsequently became the team leader. |
+| 44 | simultaneously | 副詞 | 同時地 | Both teams started simultaneously. |
+| 45 | increasingly | 副詞 | 越來越…… | Customers are increasingly concerned about privacy. |
+| 46 | frequently | 副詞 | 頻繁地；經常 | We frequently review our plans. |
+| 47 | rarely | 副詞 | 很少；難得 | I rarely check email on Sundays. |
+| 48 | virtually | 副詞 | 幾乎；差不多 | The two versions are virtually identical. |
+| 49 | arguably | 副詞 | 可以說；有理由認為（保留爭論空間） | This is arguably our best option. |
+| 50 | admittedly | 副詞 | 誠然；必須承認 | Admittedly, the plan is expensive. |
+| 51 | notably | 副詞 | 尤其；值得注意地 | Several costs rose, notably rent. |
+| 52 | essentially | 副詞 | 本質上；基本上 | The two proposals are essentially the same. |
+| 53 | relatively | 副詞 | 相對地；比較而言 | The process is relatively simple. |
+| 54 | approximately | 副詞 | 大約（較正式） | The journey takes approximately two hours. |
+| 55 | deliberately | 副詞 | 故意地；刻意地 | I deliberately left the last page blank. |
+| 56 | although | 連接詞 | 雖然（接子句） | Although it rained, we went out. |
+| 57 | even though | 連接詞組 | 即使事實如此；雖然（語氣較強） | Even though I was tired, I stayed. |
+| 58 | though | 連接詞 | 雖然 | Though it's small, it's comfortable. |
+| 59 | whereas | 連接詞 | 然而；相較之下 | I prefer tea, whereas he likes coffee. |
+| 60 | while | 連接詞 | 當……時；相較之下 | I cooked while she set the table. |
+| 61 | unless | 連接詞 | 除非；若不 | We'll go unless it rains. |
+| 62 | provided that | 連接詞組 | 只要；以……為條件 | You can join provided that you register. |
+| 63 | as long as | 連接詞組 | 只要 | You can stay as long as you're quiet. |
+| 64 | even if | 連接詞組 | 即使（假設情況） | I'll go even if it rains. |
+| 65 | whether | 連接詞 | 是否；不論是否 | I don't know whether she's coming. |
+| 66 | in case | 連接詞組 | 以防；免得 | Take a coat in case it gets cold. |
+| 67 | once | 連接詞 | 一旦；……之後 | Call me once you arrive. |
+| 68 | until | 連接詞 | 直到……為止 | Wait until the light turns green. |
+| 69 | before | 連接詞 | 在……之前 | Check the address before you leave. |
+| 70 | after | 連接詞 | 在……之後 | We'll eat after they arrive. |
+| 71 | since | 連接詞 | 自從；既然 | Since you're here, let's begin. |
+| 72 | because | 連接詞 | 因為 | We stayed home because it rained. |
+| 73 | so that | 連接詞組 | 以便；為了讓 | Speak slowly so that everyone can follow. |
+| 74 | in order to | 不定詞目的用語 | 為了（接原形動詞） | I left early in order to catch the train. |
+| 75 | instead of | 介系詞組 | 而不是；取代（接名詞或 -ing） | Let's walk instead of driving. |
+| 76 | rather than | 比較／選擇連接用語 | 而非；寧可……不…… | I chose to wait rather than complain. |
+| 77 | despite | 介系詞 | 儘管（接名詞或 -ing） | We went out despite the rain. |
+| 78 | in spite of | 介系詞組 | 儘管（接名詞或 -ing） | She smiled in spite of the pain. |
+| 79 | because of | 介系詞組 | 因為（接名詞） | The game stopped because of the rain. |
+| 80 | due to | 介系詞組 | 由於（接名詞） | The delay was due to traffic. |
+| 81 | in addition to | 介系詞組 | 除了……之外還有 | In addition to teaching, she writes. |
+| 82 | as well as | 補充連接用語 | 除了……也；以及 | He designs as well as writes. |
+| 83 | in contrast | 銜接用語 | 相較之下 | The first room is dark. In contrast, this one is bright. |
+| 84 | for instance | 舉例用語 | 例如 | Try a new hobby, for instance, painting. |
+| 85 | in other words | 改述用語 | 換句話說 | It's optional; in other words, you can choose. |
+| 86 | and | 對等連接詞 | 而且；以及 | She opened the file and checked the figures. |
+| 87 | but | 對等連接詞 | 但是 | I'd like to help, but I'm busy. |
+| 88 | or | 對等連接詞 | 或者；否則 | We can meet today or talk tomorrow. |
+| 89 | yet | 對等連接詞 | 然而；卻 | The task was difficult, yet she completed it. |
+| 90 | so | 對等連接詞 | 所以 | It was late, so we left. |
+| 91 | if | 從屬連接詞 | 如果；若 | If you need help, call me. |
+| 92 | whenever | 從屬連接詞 | 每當；任何……時候 | You can call whenever you need help. |
+| 93 | wherever | 從屬連接詞 | 無論在哪裡；任何……地方 | Sit wherever you like. |
+| 94 | as soon as | 連接詞組 | 一……就…… | I'll call as soon as I arrive. |
+| 95 | now that | 連接詞組 | 既然現在…… | Now that we're all here, let's begin. |
+| 96 | given that | 連接詞組 | 考慮到……；鑑於…… | Given that time is limited, let's focus on the main issue. |
+| 97 | in the meantime | 時間銜接用語 | 在此期間；與此同時 | The report will arrive tomorrow. In the meantime, let's review the budget. |
+| 98 | on the other hand | 對比銜接用語 | 另一方面（比較不同面向） | The flat is small. On the other hand, it's close to work. |
+| 99 | for example | 舉例用語 | 例如 | Some tasks, for example data entry, can be automated. |
+| 100 | in summary | 總結用語 | 總而言之；總結來說 | In summary, we need more time and a smaller budget. |
 
 ## 易混用法
 
@@ -117,8 +117,10 @@
 - **Hardly** 是「幾乎不」，不是「努力地」；努力工作是 work hard。
 - **Eventually** 是「最後終於」，不是「可能」。
 - **Instead of + 名詞/-ing**；**in order to + 原形動詞**。
-- **Practical** 偏實用、實際可用；**pragmatic** 偏重視實效與務實取捨。
-- **Efficient** 重少浪費時間或資源；**effective** 重能達成效果。
+
+- **If / as soon as / once** 表示未來情況時，從屬子句通常用現在式：I'll call as soon as I arrive，而不是 as soon as I will arrive。
+- **Conversely** 表示反向關係；**on the other hand** 常比較另一個面向，不一定是完全相反。
+- **Virtually** 在表中表示「幾乎」，不是線上進行；**arguably** 是提出可辯論的看法，不是宣稱毫無疑問。
 
 ## 記憶方式
 
