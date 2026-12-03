@@ -15,6 +15,7 @@ Standalone reference tables for review and memorization; separate from the daily
 
 | Taiwan date | Lesson | Target words | Phrases (business / everyday) |
 | --- | --- | --- | --- |
+| 2026-12-03 | [Sharing information without breaking trust](lessons/2026-12-03.md) | confidential; consent; disclose; discretion; breach | err on the side of caution (business); keep it to yourself (everyday) |
 | 2026-11-30 | [Explaining why you like an artist's style — Carpetman](lessons/2026-11-30.md) | distinctive; authentic; profound; intensity; subtle | resonate with (business); get into (everyday) |
 | 2026-11-29 | [Community resources and living conditions](lessons/2026-11-29.md) | affluent; prosperous; deprived; scarce; ample | pool our resources (business); make ends meet (everyday) |
 | 2026-11-28 | [Describing spaces and atmosphere](lessons/2026-11-28.md) | serene; secluded; vibrant; exquisite; renowned | set the tone (business); a change of scenery (everyday) |
