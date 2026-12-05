@@ -1,6 +1,6 @@
-# 100 Useful English Phrases Idioms and Slang
+# 150 Useful English Phrases, Idioms, and Everyday Expressions
 
-實用片語、慣用語與常見俚語速查表。每項附語氣、繁體中文意思與短例句，方便記憶和實際運用。這是獨立 cheat sheet，不是每日課程。
+150 項實用片語、慣用語、常見俚語與日常短語速查表。每項附語氣、繁體中文意思與短例句，方便記憶和實際運用。這是獨立 cheat sheet，不是每日課程。
 
 **語氣指南：**「中性」適用範圍較廣；「職場口語」常見於會議與內部溝通；「口語」適合日常對話；「俚語」更隨意，先觀察對象與場合。不是所有片語都是 slang，也不是每個情境都適合使用慣用語。
 
@@ -107,6 +107,63 @@
 | 99 | not a big deal | 口語 | 不是什麼大事 | Don't worry; it's not a big deal. |
 | 100 | up for it | 口語 | 願意參與；有興致 | We're going hiking. Are you up for it? |
 
+## 日常高頻短語 — 101–150
+
+這一組聚焦像 **not quite** 這樣能直接用於聊天、委婉回應和表達程度的短語；不全是慣用語或俚語。101–108 委婉否定；109–115 程度；116–124 時間；125–135 理解與看法；136–150 問答與互動。
+
+| 編號 | 片語或說法 | 語氣與使用提醒 | 繁體中文意思 | 自然例句 |
+| --- | --- | --- | --- | --- |
+| 101 | not quite | 口語／中性；委婉修正或表示還差一點 | 不完全是；還差一點 | The proportions aren't quite right yet. |
+| 102 | not really | 口語；較委婉的否定 | 不太；不怎麼；其實不是 | Do you enjoy horror films? Not really. |
+| 103 | not yet | 中性；預期之後可能會發生 | 還沒 | Have you finished the sketch? Not yet. |
+| 104 | not necessarily | 中性；否定必然關係 | 不一定 | More expensive doesn't necessarily mean better. |
+| 105 | not exactly | 口語；委婉修正，也可能帶反諷 | 不完全是；並非如此 | Is it a portrait? Not exactly—it's a study of facial expressions. |
+| 106 | not at all | 中性；可強調否定或回應介意與否 | 完全不；一點也不 | Do you mind if I sit here? Not at all. |
+| 107 | not anymore | 口語；英式也常用 not any more | 不再；已經不……了 | I used to work weekends, but I don't anymore. |
+| 108 | not just yet | 口語；暫時還不，常暗示再等一下 | 還沒；暫時先不要 | Are you ready to leave? Not just yet. |
+| 109 | kind of | 口語；弱化程度；也可表示種類 | 有點；算是 | I'm kind of tired, but I can stay a little longer. |
+| 110 | sort of | 口語；弱化或保留說法 | 有點；算是 | I sort of understand, but could you show me an example? |
+| 111 | more or less | 口語／中性；近似而非完全 | 大致上；差不多 | The drawing is more or less finished. |
+| 112 | pretty much | 口語；pretty 在此不是漂亮 | 幾乎；差不多 | I've pretty much finished the report. |
+| 113 | a bit of a | 口語；後接單數名詞，弱化評論 | 有點像是；有點……的 | The new schedule is a bit of a problem. |
+| 114 | a little too | 中性；超過合適程度一點 | 有點太…… | This pencil is a little too soft for fine lines. |
+| 115 | just about | 口語；依語境可指幾乎、勉強或大約 | 差不多；幾乎 | I've just about finished shading the bowl. |
+| 116 | so far | 中性；到目前為止，情況可能改變 | 目前為止 | The drawing class has been fun so far. |
+| 117 | for now | 中性；目前採取的安排可能改變 | 暫時；目前先 | Let's leave the background blank for now. |
+| 118 | for the time being | 中性；暫時的一段時間 | 暫且；目前這段時間 | I'm practising at home for the time being. |
+| 119 | in a bit | 口語；不指定確切時間 | 過一會兒 | I'll send you the photo in a bit. |
+| 120 | once in a while | 中性；頻率不高 | 偶爾 | I draw outdoors once in a while. |
+| 121 | every now and then | 口語；頻率不固定 | 偶爾；不時 | Every now and then, I try drawing with charcoal. |
+| 122 | sooner or later | 中性；認為終究會發生 | 遲早 | You'll need to replace that worn-out eraser sooner or later. |
+| 123 | any minute now | 口語；預期很快發生，不是精確一分鐘 | 隨時就會；應該快要了 | The teacher should arrive any minute now. |
+| 124 | no longer | 中性／較書面；常放在主要動詞前 | 不再 | I no longer use that drawing app. |
+| 125 | that makes sense | 口語／中性；表示能理解邏輯 | 這樣說得通；有道理 | You started with the larger shapes? That makes sense. |
+| 126 | that sounds good | 口語；回應建議或計畫 | 聽起來不錯 | Let's meet after class. That sounds good. |
+| 127 | I see what you mean | 口語／中性；理解不一定表示同意 | 我懂你的意思 | I see what you mean about the uneven spacing. |
+| 128 | I get it | 口語；較隨意 | 我懂了；我明白 | Oh, the light is coming from the left. I get it. |
+| 129 | it depends | 中性；常接 on 或說明條件 | 要看情況 | Will I take another class? It depends on my schedule. |
+| 130 | as far as I know | 中性；限定在自己知道的範圍 | 據我所知 | As far as I know, the studio is open on Sundays. |
+| 131 | as far as I can tell | 中性；依目前觀察判斷 | 就我目前能看出的情況 | As far as I can tell, the two pencils are the same hardness. |
+| 132 | if you ask me | 口語；主動提出個人看法，可能很直接 | 依我看 | If you ask me, the simpler version works better. |
+| 133 | to be honest | 口語／中性；常引出坦白評價 | 老實說 | To be honest, I enjoyed the practice more than I expected. |
+| 134 | I suppose so | 口語；保留或不很熱切的同意 | 我想是吧 | Is this enough practice for today? I suppose so. |
+| 135 | I guess so | 口語；不太確定或不很熱切的同意 | 大概是吧；我想也是 | Will the shop still be open? I guess so. |
+| 136 | why not? | 口語；此處表示接受建議 | 好啊；有何不可 | Shall we try a charcoal class? Why not? |
+| 137 | how come? | 口語；詢問原因，後接直述語序 | 怎麼會？為什麼？ | How come you chose pencil drawing? |
+| 138 | what do you mean? | 中性；語調決定是澄清還是質疑 | 你是什麼意思？ | What do you mean by a softer edge? |
+| 139 | do you mean ...? | 中性；確認對方意思 | 你的意思是……嗎？ | Do you mean I should make the shadow darker? |
+| 140 | let me think | 口語；爭取思考時間 | 讓我想一下 | Let me think. Thursday might work. |
+| 141 | give me a second | 口語；請對方稍等，不一定真是一秒 | 等我一下 | Give me a second—I'm saving the file. |
+| 142 | go ahead | 口語／中性；准許或請對方先做 | 請便；你先；開始吧 | Can I use this chair? Go ahead. |
+| 143 | no rush | 口語；表示不用趕 | 不用急 | Send it when you're ready. No rush. |
+| 144 | take a look | 口語／中性；常接 at | 看一下 | Could you take a look at my sketch? |
+| 145 | let me know | 中性；請對方之後告知 | 告訴我；讓我知道 | Let me know if the class time changes. |
+| 146 | it's up to you | 口語／中性；語調可能影響親切程度 | 由你決定 | We can draw indoors or outside. It's up to you. |
+| 147 | either way | 中性；無論兩個選項中的哪個 | 不管哪種方式；反正都…… | We can meet at six or seven. Either way, I'll bring my sketchbook. |
+| 148 | if anything | 中性；修正前述方向，常指反而更接近另一情況 | 真要說的話；反而 | The new class isn't easier. If anything, it's harder. |
+| 149 | if not | 中性；此處回指前面的條件不成立 | 如果不行；否則 | Can you meet on Saturday? If not, Sunday works too. |
+| 150 | at least | 中性；可表示最低數量或退一步的安慰 | 至少；起碼 | The drawing isn't finished, but at least the outline is done. |
+
 ## 易混用法
 
 - 正確形式是 **bite the bullet**，不是 bite a bullet；意思是決定承受困難去做必要的事。
@@ -119,6 +176,19 @@
 - **Low-key** 在表中是俚語副詞用法；a low-key event 則是「低調、不鋪張的活動」。
 - **A steep learning curve** 日常通常指一開始需要迅速學很多、上手有挑戰，不要只按圖表字面理解。
 - **My bad / I'm down / low-key** 適合熟悉的人之間的隨意對話；正式道歉可用 That was my mistake。
+
+### 新增短語的易混用法
+
+- **Not quite / not really / not yet**：not quite 常指「接近但未完全達到」；not really 常是委婉的「不太／不是」；not yet 指「到現在還沒」。例如：The shape isn't quite right（形狀還差一點）；I don't really like it（我不太喜歡）；I haven't finished yet（我還沒完成）。
+- **Not necessarily** 否定「一定如此」，不是直接說整件事是錯的：Expensive doesn't necessarily mean better。
+- **Not exactly** 常用來修正理解；也能帶反諷。說 It's not exactly cheap 時，往往是在暗示「其實很貴」，不只是價格差一點。
+- **Kind of / sort of / pretty much** 適合日常對話；正式寫作要看你究竟想表達「有點」「某種程度」還是「幾乎」，不要一律互換。
+- **So far** 回顧到現在為止；**for now / for the time being** 表示暫時的安排。So far, it's working / Let's use it for now。
+- **How come + 直述語序**：How come you're late? 通常不說 How come are you late?；一般 why 問句則是 Why are you late?
+- **I see what you mean** 是理解，不一定同意；**I suppose so / I guess so** 常有保留。語調會影響聽起來是否勉強。
+- **If anything** 常將推論轉向另一邊，不等於 if not：It isn't cheaper; if anything, it's more expensive。
+- **Not anymore / no longer**：I don't draw there anymore / I no longer draw there。不要在此說 I don't no longer draw there。
+- **Not at all** 可強調否定，也常回應介意與否：Do you mind? — Not at all（不介意）。回答「是否喜歡」時，Not at all 則是很強的「完全不喜歡」。
 
 ## 記憶方式
 
