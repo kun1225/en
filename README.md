@@ -15,6 +15,7 @@ Standalone reference tables for review and memorization; separate from the daily
 
 | Taiwan date | Lesson | Target words | Phrases (business / everyday) |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Making your meaning clear](lessons/2026-12-07.md) | articulate; assert; concede; formulate; evoke | get your point across (business); say what you mean (everyday) |
 | 2026-12-04 | [Talking about learning to draw](lessons/2026-12-04.md) | meticulous; perceptive; engrossed; intuition; spontaneously | learn by doing (business); get a feel for something (everyday) |
 | 2026-12-03 | [Sharing information without breaking trust](lessons/2026-12-03.md) | confidential; consent; disclose; discretion; breach | err on the side of caution (business); keep it to yourself (everyday) |
 | 2026-11-30 | [Explaining why you like an artist's style — Carpetman](lessons/2026-11-30.md) | distinctive; authentic; profound; intensity; subtle | resonate with (business); get into (everyday) |
